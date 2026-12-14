@@ -8,7 +8,12 @@ module Square
       extend Square::Internal::Types::Enum
 
       TERMINAL = "TERMINAL"
+      REGISTER = "REGISTER"
+      IOS = "IOS"
+      ANDROID = "ANDROID"
       HANDHELD = "HANDHELD"
+      KIOSK = "KIOSK"
+      SOLO_STATION = "SOLO_STATION"
     end
   end
 end

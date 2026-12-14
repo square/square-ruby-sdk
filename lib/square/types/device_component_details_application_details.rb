@@ -5,7 +5,7 @@ require_relative "../../square"
 module Square
   module Types
     class DeviceComponentDetailsApplicationDetails < Internal::Types::Model
-      field :application_type, -> { String }, optional: true, nullable: false
+      field :application_type, -> { Square::Types::ApplicationType }, optional: true, nullable: false
 
       field :version, -> { String }, optional: true, nullable: false
 

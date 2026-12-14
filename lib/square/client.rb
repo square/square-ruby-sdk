@@ -12,10 +12,10 @@ module Square
       @raw_client = Square::Internal::Http::RawClient.new(
         base_url: base_url || Square::Environment::PRODUCTION,
         headers: {
-          "User-Agent" => "square.rb/48.1.0.20261118",
+          "User-Agent" => "square.rb/49.0.0.20261216",
           "X-Fern-Language" => "Ruby",
           Authorization: "Bearer #{token}",
-          "Square-Version" => "2026-11-18"
+          "Square-Version" => "2026-12-16"
         },
         max_retries: max_retries,
         timeout: timeout
