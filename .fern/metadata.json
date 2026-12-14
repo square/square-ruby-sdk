@@ -6,10 +6,10 @@
     "enableWireTests": true,
     "omitUnsetModelFields": true
   },
-  "originGitCommit": "2e6eeaa128a1cfb820d04cb151d24c94e3c27c76",
+  "originGitCommit": "18aac491b15f9fde4f06158fcf18d5f1af4f28e4",
   "originGitCommitIsDirty": false,
   "invokedBy": "ci",
-  "requestedVersion": "48.1.0.20261118",
-  "ciProvider": "github",
-  "sdkVersion": "48.1.0.20261118"
+  "requestedVersion": "49.0.0.20261216",
+  "ciProvider": "buildkite",
+  "sdkVersion": "49.0.0.20261216"
 }

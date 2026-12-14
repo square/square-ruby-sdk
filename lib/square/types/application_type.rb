@@ -5,21 +5,19 @@ require_relative "../../square"
 module Square
   module Types
     module ApplicationType
-      # ApplicationType is an alias for Object
+      extend Square::Internal::Types::Enum
 
-      # @option str [String]
-      #
-      # @return [untyped]
-      def self.load(str)
-        ::JSON.parse(str)
-      end
-
-      # @option value [untyped]
-      #
-      # @return [String]
-      def self.dump(value)
-        ::JSON.generate(value)
-      end
+      SQUARE_POS = "SQUARE_POS"
+      RETAIL = "RETAIL"
+      RESTAURANT = "RESTAURANT"
+      INVOICES = "INVOICES"
+      APPOINTMENTS = "APPOINTMENTS"
+      KDS = "KDS"
+      TERMINAL_API = "TERMINAL_API"
+      READER_SDK = "READER_SDK"
+      FNB_KIOSK = "FNB_KIOSK"
+      KIOSK = "KIOSK"
+      SQUID_KIOSK = "SQUID_KIOSK"
     end
   end
 end
